@@ -1,0 +1,13 @@
+# Environment & secrets
+.env
+credentials.json
+token.pickle
+
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Data files (optional)
+*.xlsx
+*.zip
